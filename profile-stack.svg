@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300">
-<defs>
+<style>@media (prefers-reduced-motion:no-preference){#phone{animation:float 5s ease-in-out infinite}#line{animation:typing 7s steps(28) infinite}#spark{animation:pulse 3s ease-in-out infinite}@keyframes float{50%{transform:translateY(-11px)}}@keyframes typing{0%,8%{width:0px}55%,94%{width:510px}100%{width:0px}}@keyframes pulse{50%{opacity:.38}}}</style><defs><clipPath id="type"><rect id="line" x="55" y="190" width="510" height="56"/></clipPath>
 <linearGradient id="sky" x2="1" y2="1"><stop stop-color="#101526"/><stop offset="1" stop-color="#24244d"/></linearGradient>
 <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffce86"/><stop offset="1" stop-color="#ff728b"/></linearGradient>
 <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#b3b7ff" opacity=".18"/></pattern>
@@ -8,10 +8,10 @@
 <rect x="608" width="472" height="300" rx="24" fill="url(#grid)"/>
 <g font-family="Arial,sans-serif"><path d="M56 64h44" stroke="#ffaf87" stroke-width="5"/><text x="116" y="71" font-size="21" letter-spacing="4" fill="#ffbc96" font-weight="bold">FULL STACK DEVELOPER</text>
 <text x="51" y="169" fill="#fff9ef" font-size="82" font-weight="bold" letter-spacing="-4">Shivam Patkar</text>
-<text x="55" y="232" font-size="30" fill="#cccef1">Building for mobile and the web.</text></g>
+<text clip-path="url(#type)" x="55" y="232" font-family="monospace" font-size="28" fill="#cccef1">React Native + MERN stack_</text></g>
 <circle cx="909" cy="121" r="102" fill="url(#sun)"/>
 <g transform="rotate(-5 816 150)"><rect x="673" y="74" width="287" height="178" rx="16" fill="#090e20"/><rect x="666" y="65" width="287" height="178" rx="16" fill="#343260" stroke="#bbb4ff" stroke-width="3"/><path d="M666 101H953" stroke="#bbb4ff" stroke-width="2"/>
 <circle cx="688" cy="83" r="5" fill="#ff8599"/><circle cx="705" cy="83" r="5" fill="#ffd28e"/><circle cx="722" cy="83" r="5" fill="#7eeacf"/>
 <g stroke-linecap="round" fill="none" stroke-width="9"><path stroke="#ffad8c" d="M695 130h52m-28 52h44"/><path stroke="#aea5ff" d="M766 130h72m-118 26h92m-117 52h38"/><path stroke="#79e8d1" d="M829 156h41m-87 26h54m-85 26h48"/></g></g>
-<g transform="rotate(9 944 185)"><rect x="889" y="98" width="108" height="180" rx="22" fill="#10152a" stroke="#edeaff" stroke-width="4"/><rect x="925" y="107" width="36" height="5" rx="3" fill="#bbb4ff"/><rect x="900" y="125" width="86" height="86" rx="14" fill="#8174ec"/><path d="M927 155l-13 13 13 13m32-26 13 13-13 13m-11-32-10 38" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="5"/><path d="M905 227h70m-70 13h43m-20 25h30" stroke="#bdb7ff" stroke-width="5" stroke-linecap="round"/></g>
-<path fill="#82f3db" d="M634 183q1 23 23 24-22 1-23 24-1-23-23-24 22-1 23-24M1030 50q1 18 18 19-17 1-18 19-1-18-18-19 17-1 18-19"/></svg>
+<g id="phone"><g transform="rotate(9 944 185)"><rect x="889" y="98" width="108" height="180" rx="22" fill="#10152a" stroke="#edeaff" stroke-width="4"/><rect x="925" y="107" width="36" height="5" rx="3" fill="#bbb4ff"/><rect x="900" y="125" width="86" height="86" rx="14" fill="#8174ec"/><path d="M927 155l-13 13 13 13m32-26 13 13-13 13m-11-32-10 38" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="5"/><path d="M905 227h70m-70 13h43m-20 25h30" stroke="#bdb7ff" stroke-width="5" stroke-linecap="round"/></g>
+</g><path id="spark" fill="#82f3db" d="M634 183q1 23 23 24-22 1-23 24-1-23-23-24 22-1 23-24M1030 50q1 18 18 19-17 1-18 19-1-18-18-19 17-1 18-19"/><path d="M15 296Q185 242 367 280T720 285L720 300H25Z" fill="#9384ff" opacity=".13"/></svg>
