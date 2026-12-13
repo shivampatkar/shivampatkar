@@ -2,30 +2,18 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/shivam-patkar-463a4324b/"><b>LinkedIn</b></a> &nbsp; / &nbsp; <a href="mailto:shivampatkar2601@gmail.com"><b>Email</b></a> &nbsp; / &nbsp; <a href="https://github.com/shivampatkar/React-Native-Expo-Apk-Build-Guide"><b>Expo build guide ↗</b></a>
+<br/><br/>
+<img src="https://komarev.com/ghpvc/?username=shivampatkar&label=Profile%20views&color=6155ad&style=flat-square" alt="Profile views" />
 </p>
 
 I build **mobile apps with React Native** and **web apps with the MERN stack**. My latest projects started with two things I wanted to keep track of — where my money goes and what happens after I apply for a job.
 
-## Tech stack
+<h2 align="center">Tech stack</h2>
+<p align="center">
+<img width="540" src="https://skillicons.dev/icons?i=java,js,ts,html,css,react,nextjs,tailwind,bootstrap,vite,nodejs,express,mongodb,mysql,redis,aws,firebase,docker,git,postman&perline=10&theme=dark" alt="Java, JavaScript, TypeScript, HTML, CSS, React, Next.js, Tailwind, Bootstrap, Vite, Node.js, Express, MongoDB, MySQL, Redis, AWS, Firebase, Docker, Git and Postman" />
+</p>
 
-**Languages**  
-<img src="https://skillicons.dev/icons?i=java,js,ts,html,css&theme=dark" height="40" alt="Java · JavaScript · TypeScript · HTML · CSS" />  
-<sub>Java · JavaScript · TypeScript · HTML · CSS</sub>
-
-**Web & mobile**  
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap,vite&theme=dark" height="40" alt="React · Next.js · Tailwind CSS · Bootstrap · Vite" />  
-<sub>React · Next.js · Tailwind CSS · Bootstrap · Vite</sub>  
-<sub>React Native · Expo · NativeWind · Zustand · TanStack Query</sub>
-
-**Backend & data**  
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,redis&theme=dark" height="40" alt="Node.js · Express · MongoDB · MySQL · Redis" />  
-<sub>Node.js · Express · MongoDB · MySQL · Redis</sub>
-
-**Cloud & tools**  
-<img src="https://skillicons.dev/icons?i=aws,firebase,docker,git,postman&theme=dark" height="40" alt="AWS · Firebase · Docker · Git · Postman" />  
-<sub>AWS · Firebase · Docker · Git · Postman</sub>
-
-## Projects
+<h2 align="center">Projects</h2>
 
 <table>
 <tr>
@@ -49,3 +37,8 @@ A self-hosted Telegram bot that organizes forwarded reels, links and documents i
 </td>
 </tr>
 </table>
+
+<h2 align="center">GitHub activity</h2>
+<p align="center">
+<img width="540" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shivampatkar&theme=tokyonight" alt="GitHub stats and commits" />
+</p>
