@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="254" viewBox="0 0 1080 254">
+<defs>
+<linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#101629"/><stop offset="1" stop-color="#242054"/></linearGradient>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.2" fill="#999bf7" opacity=".32"/></pattern>
+</defs>
+<rect width="1080" height="254" rx="22" fill="url(#bg)"/>
+<rect x="638" width="430" height="254" fill="url(#dots)"/>
+<g font-family="Arial, sans-serif">
+<text x="52" y="64" fill="#78eddb" font-weight="bold" font-size="19" letter-spacing="4">FULL STACK DEVELOPER</text>
+<text x="48" y="145" fill="#fafaff" font-weight="bold" font-size="74" letter-spacing="-3">Shivam Patkar<tspan fill="#78eddb">.</tspan></text>
+<text x="52" y="201" fill="#c5caea" font-size="27">React Native  ·  React  ·  Node.js</text>
+</g>
+<g stroke-width="3" stroke-linejoin="round">
+<path transform="translate(0 72)" d="M850 30 994 88 850 146 706 88Z" stroke="#8880fd" fill="#302768"/><path transform="translate(0 36)" d="M850 30 994 88 850 146 706 88Z" stroke="#b9aaff" fill="#45358d"/><path transform="translate(0 0)" d="M850 30 994 88 850 146 706 88Z" stroke="#81f5df" fill="#184054"/>
+<path d="m824 76-30 12 30 12m52-24 30 12-30 12m-14-34-24 44" fill="none" stroke="#a0ffed" stroke-linecap="round" stroke-width="6"/>
+</g></svg>
