@@ -1,16 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="254" viewBox="0 0 1080 254">
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="300" viewBox="0 0 1080 300">
 <defs>
-<linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#101629"/><stop offset="1" stop-color="#242054"/></linearGradient>
-<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.2" fill="#999bf7" opacity=".32"/></pattern>
+<linearGradient id="sky" x2="1" y2="1"><stop stop-color="#101526"/><stop offset="1" stop-color="#24244d"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffce86"/><stop offset="1" stop-color="#ff728b"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#b3b7ff" opacity=".18"/></pattern>
 </defs>
-<rect width="1080" height="254" rx="22" fill="url(#bg)"/>
-<rect x="638" width="430" height="254" fill="url(#dots)"/>
-<g font-family="Arial, sans-serif">
-<text x="52" y="64" fill="#78eddb" font-weight="bold" font-size="19" letter-spacing="4">FULL STACK DEVELOPER</text>
-<text x="48" y="145" fill="#fafaff" font-weight="bold" font-size="74" letter-spacing="-3">Shivam Patkar<tspan fill="#78eddb">.</tspan></text>
-<text x="52" y="201" fill="#c5caea" font-size="27">React Native  ·  React  ·  Node.js</text>
-</g>
-<g stroke-width="3" stroke-linejoin="round">
-<path transform="translate(0 72)" d="M850 30 994 88 850 146 706 88Z" stroke="#8880fd" fill="#302768"/><path transform="translate(0 36)" d="M850 30 994 88 850 146 706 88Z" stroke="#b9aaff" fill="#45358d"/><path transform="translate(0 0)" d="M850 30 994 88 850 146 706 88Z" stroke="#81f5df" fill="#184054"/>
-<path d="m824 76-30 12 30 12m52-24 30 12-30 12m-14-34-24 44" fill="none" stroke="#a0ffed" stroke-linecap="round" stroke-width="6"/>
-</g></svg>
+<rect width="1080" height="300" rx="24" fill="url(#sky)"/>
+<rect x="608" width="472" height="300" rx="24" fill="url(#grid)"/>
+<g font-family="Arial,sans-serif"><path d="M56 64h44" stroke="#ffaf87" stroke-width="5"/><text x="116" y="71" font-size="21" letter-spacing="4" fill="#ffbc96" font-weight="bold">FULL STACK DEVELOPER</text>
+<text x="51" y="169" fill="#fff9ef" font-size="82" font-weight="bold" letter-spacing="-4">Shivam Patkar</text>
+<text x="55" y="232" font-size="30" fill="#cccef1">Building for mobile and the web.</text></g>
+<circle cx="909" cy="121" r="102" fill="url(#sun)"/>
+<g transform="rotate(-5 816 150)"><rect x="673" y="74" width="287" height="178" rx="16" fill="#090e20"/><rect x="666" y="65" width="287" height="178" rx="16" fill="#343260" stroke="#bbb4ff" stroke-width="3"/><path d="M666 101H953" stroke="#bbb4ff" stroke-width="2"/>
+<circle cx="688" cy="83" r="5" fill="#ff8599"/><circle cx="705" cy="83" r="5" fill="#ffd28e"/><circle cx="722" cy="83" r="5" fill="#7eeacf"/>
+<g stroke-linecap="round" fill="none" stroke-width="9"><path stroke="#ffad8c" d="M695 130h52m-28 52h44"/><path stroke="#aea5ff" d="M766 130h72m-118 26h92m-117 52h38"/><path stroke="#79e8d1" d="M829 156h41m-87 26h54m-85 26h48"/></g></g>
+<g transform="rotate(9 944 185)"><rect x="889" y="98" width="108" height="180" rx="22" fill="#10152a" stroke="#edeaff" stroke-width="4"/><rect x="925" y="107" width="36" height="5" rx="3" fill="#bbb4ff"/><rect x="900" y="125" width="86" height="86" rx="14" fill="#8174ec"/><path d="M927 155l-13 13 13 13m32-26 13 13-13 13m-11-32-10 38" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="5"/><path d="M905 227h70m-70 13h43m-20 25h30" stroke="#bdb7ff" stroke-width="5" stroke-linecap="round"/></g>
+<path fill="#82f3db" d="M634 183q1 23 23 24-22 1-23 24-1-23-23-24 22-1 23-24M1030 50q1 18 18 19-17 1-18 19-1-18-18-19 17-1 18-19"/></svg>
